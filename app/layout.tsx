@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Inter, Space_Grotesk } from "next/font/google";
-import { footer, hero } from "@/lib/content";
+import { site } from "@/lib/content";
 import "./globals.css";
 
 /* Typography (brand guide): Space Grotesk for display & headlines, Inter for text & interface,
@@ -10,8 +10,23 @@ const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  title: `EQIP - ${hero.title.replace(/\*/g, "").replace(/ /g, " ")}`,
-  description: footer.line,
+  metadataBase: new URL(site.url),
+  title: site.title,
+  description: site.description,
+  applicationName: site.name,
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: "/",
+    siteName: site.name,
+    title: site.title,
+    description: site.description,
+  },
+  twitter: {
+    card: "summary",
+    title: site.title,
+    description: site.description,
+  },
 };
 
 export const viewport: Viewport = {

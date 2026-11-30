@@ -26,11 +26,11 @@ export default function Home() {
       <Nav />
       <main id="top">
         <Hero />
-        <Marquee />
         <Problem />
         <WhatWeSee />
         <Capabilities />
         <Agents />
+        <Marquee />
         <WhereItMatters />
         <Evidence />
         <About />

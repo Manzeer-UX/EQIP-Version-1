@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { nav } from "@/lib/content";
+import { nav, site } from "@/lib/content";
 import { getLenis } from "@/lib/scroll";
 import { Arrow, Button } from "./ui";
 
@@ -59,7 +59,7 @@ export function Nav() {
         <div className="nav__inner">
           <a className="nav__logo" href="#top" aria-label="EQIP - home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/assets/eqip-logo.png" alt={`${nav.brand} - Intelligent QA`} width={560} height={134} />
+            <img src="/assets/eqip-logo.png" alt={nav.brand} width={560} height={134} />
           </a>
           <nav className="nav__links" aria-label="Primary">
             {nav.links.map((l) => (
@@ -112,7 +112,7 @@ export function Nav() {
             <span>{nav.cta.label}</span>
             <Arrow />
           </a>
-          <p className="mobile-menu__note">Software intelligence · Intelligent QA</p>
+          <p className="mobile-menu__note">{site.descriptor}</p>
         </div>
       </div>
     </>

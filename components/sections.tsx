@@ -403,7 +403,7 @@ export function Footer() {
       <div className="container footer__grid">
         <a className="footer__logo" href="#top" aria-label="EQIP - back to top">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/assets/eqip-logo.png" alt="EQIP - Intelligent QA" width={560} height={134} loading="lazy" />
+          <img src="/assets/eqip-logo.png" alt="EQIP" width={560} height={134} loading="lazy" />
         </a>
         <p className="footer__line">{footer.line}</p>
         <nav className="footer__nav" aria-label="Footer">

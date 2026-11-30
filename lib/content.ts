@@ -1,7 +1,9 @@
 /**
- * All homepage copy, taken verbatim from "Homepage Content.docx".
+ * All homepage copy.
+ * Narrative: Capture → Connect → Understand → Test → Validate → Evolve, anchored on
+ * "Your business has an ontology. EQIP brings it to life."
  * `*word*` marks words rendered in the blue accent colour inside headlines.
- * ` ` (non-breaking space) only keeps the last two words of a headline together.
+ * ` ` (non-breaking space) keeps the last two words of a headline together.
  * `\n` starts a new line in a headline; each line stays on one row where the screen is wide enough.
  */
 
@@ -10,24 +12,34 @@ export type Link = { label: string; href: string };
 export const nav = {
   brand: "EQIP",
   links: [
-    { label: "What We See", href: "#what-we-see" },
+    { label: "How It Works", href: "#what-we-see" },
     { label: "Capabilities", href: "#capabilities" },
     { label: "AI Agents", href: "#agents" },
-    { label: "Where It Matters", href: "#where-it-matters" },
+    { label: "Use Cases", href: "#where-it-matters" },
     { label: "Evidence", href: "#evidence" },
     { label: "About EQIP", href: "#about" },
   ] satisfies Link[],
   cta: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
 };
 
-export const hero = {
-  title: "Know your business *before* it becomes a risk.",
-  body: "Your organisation’s software holds years of business decisions, customer commitments, rules, and hard-won knowledge. EQIP helps you see it clearly - so you can modernise, change, validate, and move forward with confidence.",
-  primary: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
-  secondary: { label: "Explore the Evidence", href: "#evidence" } satisfies Link,
+export const site = {
+  name: "EQIP",
+  url: "https://eqip-version-1.vercel.app",
+  title: "EQIP | Business and software ecosystem intelligence",
+  description:
+    "EQIP captures the knowledge scattered across your organisation, connects it into a clear model of how your business works, and uses that understanding to test and validate your software, workflows and integrations.",
+  // Short line used in the mobile menu.
+  descriptor: "Business & software ecosystem intelligence",
 };
 
-// Scrolling keyword band under the hero.
+export const hero = {
+  title: "Your business has an *ontology.* EQIP brings it to life.",
+  body: "Your organisation’s knowledge is scattered across systems, code, processes, documents and people. EQIP captures it, connects it into a clear model of how your business works, and uses that understanding to test and validate your software, workflows and integrations.",
+  primary: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
+  secondary: { label: "See How EQIP Works", href: "#what-we-see" } satisfies Link,
+};
+
+// Scrolling keyword band between the AI agents and the use cases.
 export const keywords = [
   "Knowledge Graph",
   "Zero Trust Authentication",
@@ -39,47 +51,49 @@ export const keywords = [
 
 export const problem = {
   eyebrow: "The problem",
-  title: "The most valuable knowledge in your business may be the least documented.",
-  body: "Across every enterprise are applications that have outlived their original teams, systems connected in ways no diagram captures, and business rules buried in code, processes, and people’s memory.",
-  bridge: "That is manageable - until a transformation, migration, acquisition, or rapid release asks a simple question:",
+  // Picks up the hero line ("Your business has an ontology…") and sets up the question that follows.
+  title: "That ontology exists.\nMost of it is *undocumented.*",
+  body: "It lives in applications that have outlived their original teams, in systems connected in ways no diagram captures, and in business rules buried in code, processes and people’s memory.",
+  bridge: "Hidden knowledge is manageable - until a transformation, migration, acquisition or rapid release asks a simple question:",
   question: "What will this change affect?",
   answerLead: "For too many organisations, the honest answer is:",
   answer: "we do not know yet.",
 };
 
 export const visible = {
-  eyebrow: "What EQIP makes visible",
-  title: "Clarity before change.\n*Confidence after it.*",
-  body: "EQIP brings together the evidence already distributed across your software estate: how applications behave, where dependencies sit, what business rules matter, and where change creates risk.",
-  body2: "It gives leaders and delivery teams a clearer basis for decisions that are usually made under pressure.",
+  eyebrow: "How EQIP works",
+  title: "From scattered knowledge\nto *connected intelligence.*",
+  // Opens by answering "we do not know yet." from the question above.
+  body: "EQIP changes that answer. It captures the knowledge spread across your tools, repositories, documents and teams, and connects it into one model of your business ontology: the concepts, rules, processes, systems and relationships that define how you operate.",
+  body2: "With that model in place, EQIP tests and validates with real business context, so teams can see what a change will touch before they make it.",
   pillars: [
     {
-      title: "Understand what you own",
-      text: "Surface the real behaviour, relationships, and hidden knowledge within complex applications.",
+      title: "Capture what your business knows",
+      text: "Draw out the knowledge held in code, requirements, tools, workflows, test data and the people who built them.",
     },
     {
-      title: "Preserve what matters",
-      text: "Protect the business logic and institutional memory that should not be lost during change.",
+      title: "Connect how everything fits",
+      text: "Link systems, business rules, processes and dependencies into one structured view of how your organisation operates.",
     },
     {
       title: "Validate what changes",
-      text: "Focus attention on the parts of the estate where confidence is most needed.",
+      text: "Use that context to decide what to test, how deeply and in what order, across applications, workflows and integrations.",
     },
     {
       title: "Evolve without blind spots",
-      text: "Make modernisation, releases, and investment decisions with a living view of software reality.",
+      text: "Make modernisation, release and investment decisions with a living view of how your business and software actually work.",
     },
   ],
 };
 
 export const capabilities = {
   eyebrow: "The capabilities behind EQIP",
-  title: "Eleven capabilities.\n*One connected intelligence.*",
-  body: "Each outcome EQIP delivers is powered by capabilities that work together, so what is learned in one part of the estate informs every decision that follows.",
-  // Grouped under the four outcomes from "What EQIP makes visible".
+  title: "Eleven capabilities.\n*Working as one system.*",
+  body: "Together they take your organisation from capture and connection to understanding, testing, validation and continuous improvement. What one capability learns, the others build on.",
+  // Grouped under the four outcomes from "How EQIP works".
   groups: [
     {
-      label: "Understand what you own",
+      label: "Capture what your business knows",
       items: [
         {
           title: "Software Intelligence Fabric",
@@ -91,7 +105,7 @@ export const capabilities = {
         },
         {
           title: "Application Behavior Intelligence",
-          text: "Understand application workflows, dependencies and behavioral patterns to create context-aware test scenarios.",
+          text: "Understand application workflows, dependencies and behavioural patterns to create context-aware test scenarios.",
         },
         {
           title: "Software Due Diligence Engine",
@@ -100,7 +114,7 @@ export const capabilities = {
       ],
     },
     {
-      label: "Preserve what matters",
+      label: "Connect how everything fits",
       items: [
         {
           title: "Engineering Memory Graph",
@@ -117,7 +131,7 @@ export const capabilities = {
       items: [
         {
           title: "Multi-Agent Quality Orchestration Framework",
-          text: "Specialized AI agents collaborate to interpret requirements, generate tests, execute scenarios, analyze failures and produce quality insights.",
+          text: "Specialised AI agents collaborate to interpret requirements, generate tests, execute scenarios, analyse failures and produce quality insights.",
         },
         {
           title: "Generative Test Synthesis",
@@ -148,7 +162,7 @@ export const capabilities = {
 export const agents = {
   eyebrow: "Core intelligence modules",
   title: "20 AI Agents, *One Platform.*",
-  body: "Purpose-built agents that collaborate across the entire testing lifecycle - no human in the loop required.",
+  body: "Purpose-built agents that share the same connected understanding of your ecosystem and collaborate across the testing lifecycle, from requirements to production.",
   modules: [
     {
       stage: "Requirement analysis",
@@ -191,8 +205,8 @@ export const agents = {
 };
 
 export const matters = {
-  eyebrow: "Where confidence matters most",
-  title: "When the cost of being wrong is *high.*",
+  eyebrow: "Where EQIP delivers value",
+  title: "Where enterprises put EQIP to *work.*",
   cases: [
     {
       title: "Modernisation and migration",
@@ -229,7 +243,7 @@ export const evidence = {
 
 export const experience = {
   eyebrow: "Built on experience with complex software",
-  title: "Enterprise software is never just *software.*",
+  title: "Enterprise software is never just *software.*",
   body: "It is the accumulated record of how an organisation operates: exceptions made for customers, rules shaped by regulation, decisions taken during growth, and workarounds that became essential.",
   // The four layers named in the sentence above, shown as the strata graphic.
   strata: [
@@ -239,14 +253,14 @@ export const experience = {
     "Workarounds that became essential",
   ],
   statement:
-    "EQIP is built for that reality. We combine deep quality and software assurance experience with a modern intelligence layer designed for estates that are complex, consequential, and constantly changing.",
+    "EQIP is built for that reality. We combine deep quality and software assurance experience with an intelligence layer that captures how your organisation really works, so every test and every decision starts from context.",
   proof:
     "[Insert approved proof statement here: e.g., “Built on more than [X] years of experience supporting enterprise software quality and transformation.”]",
 };
 
 export const field = {
   eyebrow: "Evidence from the field",
-  title: "The work speaks for *itself.*",
+  title: "What changes when knowledge is *connected.*",
   linkLabel: "Read the case study",
   stories: [
     {
@@ -289,12 +303,12 @@ export const field = {
 };
 
 export const closing = {
-  title: "The next change should not depend on what someone happens to *remember.*",
-  body: "Bring the intelligence already inside your software into view. Understand what matters, preserve what works, and change with confidence.",
+  title: "The next change should not depend on what someone happens to *remember.*",
+  body: "Bring your business ontology to life. Capture what your organisation knows, connect it, and validate every change with the context it deserves.",
   primary: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
   secondary: { label: "See EQIP in Context", href: "#where-it-matters" } satisfies Link,
 };
 
 export const footer = {
-  line: "EQIP helps organisations understand, preserve, validate, and continuously evolve their software with confidence.",
+  line: "EQIP captures and connects your organisation’s knowledge, then uses it to understand, test and validate your business and software ecosystem with confidence.",
 };
