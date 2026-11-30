@@ -1633,15 +1633,6 @@ html:not(.js) .stratum {
   line-height: 1.12;
   letter-spacing: -0.032em;
 }
-.proof-slot {
-  padding: 22px 24px;
-  border: 1px dashed rgba(154, 168, 189, 0.4);
-  border-radius: 16px;
-  font-size: 14.5px;
-  line-height: 1.55;
-  color: var(--graphite-300);
-}
-
 /* ---------- field / case studies ---------- */
 .field {
   position: relative;

@@ -254,8 +254,6 @@ export const experience = {
   ],
   statement:
     "EQIP is built for that reality. We combine deep quality and software assurance experience with an intelligence layer that captures how your organisation really works, so every test and every decision starts from context.",
-  proof:
-    "[Insert approved proof statement here: e.g., “Built on more than [X] years of experience supporting enterprise software quality and transformation.”]",
 };
 
 export const field = {

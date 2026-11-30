@@ -62,7 +62,7 @@ Scope: copy and metadata only. Layout, styling, components, animations, navigati
 
 These were left as they are rather than invented or guessed.
 
-1. **Visible placeholder in About.** The live page shows "[Insert approved proof statement here: e.g., "Built on more than [X] years of experience…"]". Needs an approved proof statement or removal.
+1. **Proof statement in About.** The "[Insert approved proof statement here…]" placeholder has been removed. Add an approved proof statement (for example years of experience) later if one is available.
 2. **Case studies.** Both stories are unnamed, have no measurable outcomes, and "Read the case study" links go to `#`. Confirm they are approved and real, add links, or hide the links.
 3. **Keyword band.** "Zero Trust Authentication", "ML Monitoring" and "Model Result Verification" are not described anywhere else on the site. Confirm these are real EQIP capabilities, or replace them with terms the page supports.
 4. **Removed claim.** "No human in the loop required" (AI agents) was removed as unsubstantiated. Reinstate only if it is approved and accurate.

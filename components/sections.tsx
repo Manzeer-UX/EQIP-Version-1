@@ -342,9 +342,6 @@ export function About() {
 
         <div className="about__foot">
           <HighlightText className="about__statement" text={experience.statement} />
-          <p className="proof-slot" data-reveal="">
-            {experience.proof}
-          </p>
         </div>
       </div>
     </section>
