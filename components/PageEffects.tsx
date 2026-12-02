@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Lenis from "lenis";
+import { DEMO_HASH } from "@/lib/content";
 import { clamp, scrollToHash, setLenis } from "@/lib/scroll";
 
 /**
@@ -37,6 +38,7 @@ export function PageEffects() {
       const a = (e.target as Element | null)?.closest?.('a[href^="#"]') as HTMLAnchorElement | null;
       if (!a) return;
       const hash = a.getAttribute("href") ?? "#";
+      if (hash === DEMO_HASH) return; // opens the Request a Demo dialog instead (DemoDialog)
       e.preventDefault();
       if (hash.length > 1) scrollToHash(hash);
     };

@@ -9,6 +9,9 @@
 
 export type Link = { label: string; href: string };
 
+// Links to this hash open the "Request a Demo" dialog (components/DemoDialog.tsx).
+export const DEMO_HASH = "#request-demo";
+
 export const nav = {
   brand: "EQIP",
   links: [
@@ -19,7 +22,7 @@ export const nav = {
     { label: "Evidence", href: "#evidence" },
     { label: "About EQIP", href: "#about" },
   ] satisfies Link[],
-  cta: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
+  cta: { label: "Talk to an Expert", href: DEMO_HASH } satisfies Link,
 };
 
 export const site = {
@@ -35,7 +38,7 @@ export const site = {
 export const hero = {
   title: "Your business has an *ontology.* EQIP brings it to life.",
   body: "Your organisation’s knowledge is scattered across systems, code, processes, documents and people. EQIP captures it, connects it into a clear model of how your business works, and uses that understanding to test and validate your software, workflows and integrations.",
-  primary: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
+  primary: { label: "Talk to an Expert", href: DEMO_HASH } satisfies Link,
   secondary: { label: "See How EQIP Works", href: "#what-we-see" } satisfies Link,
 };
 
@@ -303,10 +306,35 @@ export const field = {
 export const closing = {
   title: "The next change should not depend on what someone happens to *remember.*",
   body: "Bring your business ontology to life. Capture what your organisation knows, connect it, and validate every change with the context it deserves.",
-  primary: { label: "Talk to an Expert", href: "#contact" } satisfies Link,
+  primary: { label: "Talk to an Expert", href: DEMO_HASH } satisfies Link,
   secondary: { label: "See EQIP in Context", href: "#where-it-matters" } satisfies Link,
 };
 
 export const footer = {
   line: "EQIP captures and connects your organisation’s knowledge, then uses it to understand, test and validate your business and software ecosystem with confidence.",
+};
+
+export const demo = {
+  title: "Request a Demo",
+  subtitle: "Share your details and our team will connect with you.",
+  fields: {
+    name: { label: "Full Name", autoComplete: "name" },
+    email: { label: "Work Email", autoComplete: "email" },
+    company: { label: "Company Name", autoComplete: "organization" },
+    phone: { label: "Phone Number", autoComplete: "tel", placeholder: "+44 7700 900123", optional: true },
+    message: { label: "Message / Requirement", placeholder: "Tell us about your systems, the change ahead, or what you would like to see.", optional: true },
+  },
+  submit: "Submit",
+  sending: "Sending…",
+  errors: {
+    name: "Please enter your full name.",
+    email: "Please enter a valid work email.",
+    company: "Please enter your company name.",
+    generic: "We couldn’t send your request just now. Please try again in a moment.",
+  },
+  success: {
+    title: "Thank you.",
+    body: "Your request is with our team. We will be in touch shortly.",
+    close: "Close",
+  },
 };

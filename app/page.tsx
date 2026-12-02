@@ -1,3 +1,4 @@
+import { DemoDialog } from "@/components/DemoDialog";
 import { EstateCanvas } from "@/components/EstateCanvas";
 import { Nav } from "@/components/Nav";
 import { PageEffects } from "@/components/PageEffects";
@@ -39,6 +40,7 @@ export default function Home() {
       </main>
       <Footer />
       <PageEffects />
+      <DemoDialog />
     </>
   );
 }
